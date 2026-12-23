@@ -1,4 +1,4 @@
-FROM php:8.5.13-cli-alpine
+FROM php:8.5.14-cli-alpine
 
 ENV COMPOSER_ALLOW_SUPERUSER=1
 
